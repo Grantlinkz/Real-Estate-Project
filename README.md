@@ -451,5 +451,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 
 **Last Updated**: December 2025
-**Maintainer**: @Grantlinkz
-**Original Developer**: Parvez Alam (codeastro.com)
+**Co-Developer**:@Grantlinkz
+**Developer**: CodeAstro
